@@ -1,4 +1,4 @@
-"""Chart engine.
+~"""Chart engine.
 
 Charts are described as small JSON *specs*: the server does the aggregation
 (counts, bins, correlations, samples) and the browser draws SVG. This keeps
